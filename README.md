@@ -42,9 +42,9 @@ repos:
 ---
 
 [![Ruff](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/astral-sh/ruff/main/assets/badge/v2.json)](https://github.com/astral-sh/ruff)
-[![image](https://img.shields.io/pypi/v/ruff/0.17.6.svg)](https://pypi.python.org/pypi/ruff)
-[![image](https://img.shields.io/pypi/l/ruff/0.17.6.svg)](https://pypi.python.org/pypi/ruff)
-[![image](https://img.shields.io/pypi/pyversions/ruff/0.17.6.svg)](https://pypi.python.org/pypi/ruff)
+[![image](https://img.shields.io/pypi/v/ruff/0.17.8.svg)](https://pypi.python.org/pypi/ruff)
+[![image](https://img.shields.io/pypi/l/ruff/0.17.8.svg)](https://pypi.python.org/pypi/ruff)
+[![image](https://img.shields.io/pypi/pyversions/ruff/0.17.8.svg)](https://pypi.python.org/pypi/ruff)
 [![Actions status](https://github.com/astral-sh/ruff-pre-commit/workflows/main/badge.svg)](https://github.com/astral-sh/ruff-pre-commit/actions)
 
 A [pre-commit](https://pre-commit.com/) hook for [Ruff](https://github.com/astral-sh/ruff).
@@ -61,7 +61,7 @@ To run Ruff's [linter](https://docs.astral.sh/ruff/linter) and [formatter](https
 repos:
 - repo: https://github.com/astral-sh/ruff-pre-commit
   # Ruff version.
-  rev: v0.17.6
+  rev: v0.17.8
   hooks:
     # Run the linter.
     - id: ruff-check
@@ -77,7 +77,7 @@ To enable lint fixes, add the `--fix` argument to the lint hook:
 repos:
 - repo: https://github.com/astral-sh/ruff-pre-commit
   # Ruff version.
-  rev: v0.17.6
+  rev: v0.17.8
   hooks:
     # Run the linter.
     - id: ruff-check
@@ -93,7 +93,7 @@ When using inline YAML lists, quote arguments that contain commas:
 repos:
 - repo: https://github.com/astral-sh/ruff-pre-commit
   # Ruff version.
-  rev: v0.17.6
+  rev: v0.17.8
   hooks:
     # Run the linter.
     - id: ruff-check
@@ -106,7 +106,7 @@ To avoid running on Jupyter Notebooks, remove `jupyter` from the list of allowed
 repos:
 - repo: https://github.com/astral-sh/ruff-pre-commit
   # Ruff version.
-  rev: v0.17.6
+  rev: v0.17.8
   hooks:
     # Run the linter.
     - id: ruff-check
@@ -123,7 +123,7 @@ To lint `pyproject.toml`, add `pyproject` to the list of allowed filetypes (requ
 repos:
 - repo: https://github.com/astral-sh/ruff-pre-commit
   # Ruff version.
-  rev: v0.17.6
+  rev: v0.17.8
   hooks:
     # Run the linter.
     - id: ruff-check
@@ -142,7 +142,7 @@ the `markdown` file type, and add `quarto` to the list of allowed file types in 
 repos:
 - repo: https://github.com/astral-sh/ruff-pre-commit
   # Ruff version.
-  rev: v0.17.6
+  rev: v0.17.8
   hooks:
     # Run the formatter.
     - id: ruff-format
@@ -168,7 +168,7 @@ equivalent to the `.pre-commit-config.yaml` configuration:
 ```toml
 [[repos]]
 repo = "https://github.com/astral-sh/ruff-pre-commit"
-rev = "v0.17.6" # Ruff version.
+rev = "v0.17.8" # Ruff version.
 hooks = [
   # Run the linter.
   { id = "ruff-check", args = ["--fix"], types_or = ["python", "pyi"] },

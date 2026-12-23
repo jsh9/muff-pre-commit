@@ -23,7 +23,8 @@ SOFTWARE.
 
 This project is a fork of ruff-pre-commit, whose original license is below:
 
-Copyright (c) 2024 Astral Software Inc.
+Copyright (c) 2025-2026 Astral Software Inc.
+Copyright (c) 2026 OpenAI
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
